@@ -1,0 +1,15 @@
+body   {
+background-color: Red;
+color: White;
+font-family: Arial;
+margin: 30px;
+padding: 20px;
+}
+header {
+background-color: navy;
+color: white;
+padding: 20px;
+text-align: center;
+}
+h2 {
+color: darkblue;
